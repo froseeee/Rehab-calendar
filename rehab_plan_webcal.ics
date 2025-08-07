@@ -1,0 +1,453 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Rehabilitation Plan//RU
+BEGIN:VEVENT
+UID:vitamin-0@rehab
+DTSTAMP:20250807T090000Z
+DTSTART;TZID=Europe/Minsk:20250807T090000
+DTEND;TZID=Europe/Minsk:20250807T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-1@rehab
+DTSTAMP:20250808T090000Z
+DTSTART;TZID=Europe/Minsk:20250808T090000
+DTEND;TZID=Europe/Minsk:20250808T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-2@rehab
+DTSTAMP:20250809T090000Z
+DTSTART;TZID=Europe/Minsk:20250809T090000
+DTEND;TZID=Europe/Minsk:20250809T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-3@rehab
+DTSTAMP:20250810T090000Z
+DTSTART;TZID=Europe/Minsk:20250810T090000
+DTEND;TZID=Europe/Minsk:20250810T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-4@rehab
+DTSTAMP:20250811T090000Z
+DTSTART;TZID=Europe/Minsk:20250811T090000
+DTEND;TZID=Europe/Minsk:20250811T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-5@rehab
+DTSTAMP:20250812T090000Z
+DTSTART;TZID=Europe/Minsk:20250812T090000
+DTEND;TZID=Europe/Minsk:20250812T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-6@rehab
+DTSTAMP:20250813T090000Z
+DTSTART;TZID=Europe/Minsk:20250813T090000
+DTEND;TZID=Europe/Minsk:20250813T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-7@rehab
+DTSTAMP:20250814T090000Z
+DTSTART;TZID=Europe/Minsk:20250814T090000
+DTEND;TZID=Europe/Minsk:20250814T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-8@rehab
+DTSTAMP:20250815T090000Z
+DTSTART;TZID=Europe/Minsk:20250815T090000
+DTEND;TZID=Europe/Minsk:20250815T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-9@rehab
+DTSTAMP:20250816T090000Z
+DTSTART;TZID=Europe/Minsk:20250816T090000
+DTEND;TZID=Europe/Minsk:20250816T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-10@rehab
+DTSTAMP:20250817T090000Z
+DTSTART;TZID=Europe/Minsk:20250817T090000
+DTEND;TZID=Europe/Minsk:20250817T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-11@rehab
+DTSTAMP:20250818T090000Z
+DTSTART;TZID=Europe/Minsk:20250818T090000
+DTEND;TZID=Europe/Minsk:20250818T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-12@rehab
+DTSTAMP:20250819T090000Z
+DTSTART;TZID=Europe/Minsk:20250819T090000
+DTEND;TZID=Europe/Minsk:20250819T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-13@rehab
+DTSTAMP:20250820T090000Z
+DTSTART;TZID=Europe/Minsk:20250820T090000
+DTEND;TZID=Europe/Minsk:20250820T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-14@rehab
+DTSTAMP:20250821T090000Z
+DTSTART;TZID=Europe/Minsk:20250821T090000
+DTEND;TZID=Europe/Minsk:20250821T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-15@rehab
+DTSTAMP:20250822T090000Z
+DTSTART;TZID=Europe/Minsk:20250822T090000
+DTEND;TZID=Europe/Minsk:20250822T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-16@rehab
+DTSTAMP:20250823T090000Z
+DTSTART;TZID=Europe/Minsk:20250823T090000
+DTEND;TZID=Europe/Minsk:20250823T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-17@rehab
+DTSTAMP:20250824T090000Z
+DTSTART;TZID=Europe/Minsk:20250824T090000
+DTEND;TZID=Europe/Minsk:20250824T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-18@rehab
+DTSTAMP:20250825T090000Z
+DTSTART;TZID=Europe/Minsk:20250825T090000
+DTEND;TZID=Europe/Minsk:20250825T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-19@rehab
+DTSTAMP:20250826T090000Z
+DTSTART;TZID=Europe/Minsk:20250826T090000
+DTEND;TZID=Europe/Minsk:20250826T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-20@rehab
+DTSTAMP:20250827T090000Z
+DTSTART;TZID=Europe/Minsk:20250827T090000
+DTEND;TZID=Europe/Minsk:20250827T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-21@rehab
+DTSTAMP:20250828T090000Z
+DTSTART;TZID=Europe/Minsk:20250828T090000
+DTEND;TZID=Europe/Minsk:20250828T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-22@rehab
+DTSTAMP:20250829T090000Z
+DTSTART;TZID=Europe/Minsk:20250829T090000
+DTEND;TZID=Europe/Minsk:20250829T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-23@rehab
+DTSTAMP:20250830T090000Z
+DTSTART;TZID=Europe/Minsk:20250830T090000
+DTEND;TZID=Europe/Minsk:20250830T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-24@rehab
+DTSTAMP:20250831T090000Z
+DTSTART;TZID=Europe/Minsk:20250831T090000
+DTEND;TZID=Europe/Minsk:20250831T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-25@rehab
+DTSTAMP:20250901T090000Z
+DTSTART;TZID=Europe/Minsk:20250901T090000
+DTEND;TZID=Europe/Minsk:20250901T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-26@rehab
+DTSTAMP:20250902T090000Z
+DTSTART;TZID=Europe/Minsk:20250902T090000
+DTEND;TZID=Europe/Minsk:20250902T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-27@rehab
+DTSTAMP:20250903T090000Z
+DTSTART;TZID=Europe/Minsk:20250903T090000
+DTEND;TZID=Europe/Minsk:20250903T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-28@rehab
+DTSTAMP:20250904T090000Z
+DTSTART;TZID=Europe/Minsk:20250904T090000
+DTEND;TZID=Europe/Minsk:20250904T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:vitamin-29@rehab
+DTSTAMP:20250905T090000Z
+DTSTART;TZID=Europe/Minsk:20250905T090000
+DTEND;TZID=Europe/Minsk:20250905T091500
+SUMMARY:💊 Витамины: Мильгамма / Нейромультивит
+DESCRIPTION:Утром после еды, 1 таблетка.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-7@rehab
+DTSTAMP:20250814T180000Z
+DTSTART;TZID=Europe/Minsk:20250814T180000
+DTEND;TZID=Europe/Minsk:20250814T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-8@rehab
+DTSTAMP:20250815T180000Z
+DTSTART;TZID=Europe/Minsk:20250815T180000
+DTEND;TZID=Europe/Minsk:20250815T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-9@rehab
+DTSTAMP:20250816T180000Z
+DTSTART;TZID=Europe/Minsk:20250816T180000
+DTEND;TZID=Europe/Minsk:20250816T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-10@rehab
+DTSTAMP:20250817T180000Z
+DTSTART;TZID=Europe/Minsk:20250817T180000
+DTEND;TZID=Europe/Minsk:20250817T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-11@rehab
+DTSTAMP:20250818T180000Z
+DTSTART;TZID=Europe/Minsk:20250818T180000
+DTEND;TZID=Europe/Minsk:20250818T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-12@rehab
+DTSTAMP:20250819T180000Z
+DTSTART;TZID=Europe/Minsk:20250819T180000
+DTEND;TZID=Europe/Minsk:20250819T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-13@rehab
+DTSTAMP:20250820T180000Z
+DTSTART;TZID=Europe/Minsk:20250820T180000
+DTEND;TZID=Europe/Minsk:20250820T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-14@rehab
+DTSTAMP:20250821T180000Z
+DTSTART;TZID=Europe/Minsk:20250821T180000
+DTEND;TZID=Europe/Minsk:20250821T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-15@rehab
+DTSTAMP:20250822T180000Z
+DTSTART;TZID=Europe/Minsk:20250822T180000
+DTEND;TZID=Europe/Minsk:20250822T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-16@rehab
+DTSTAMP:20250823T180000Z
+DTSTART;TZID=Europe/Minsk:20250823T180000
+DTEND;TZID=Europe/Minsk:20250823T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-17@rehab
+DTSTAMP:20250824T180000Z
+DTSTART;TZID=Europe/Minsk:20250824T180000
+DTEND;TZID=Europe/Minsk:20250824T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-18@rehab
+DTSTAMP:20250825T180000Z
+DTSTART;TZID=Europe/Minsk:20250825T180000
+DTEND;TZID=Europe/Minsk:20250825T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-19@rehab
+DTSTAMP:20250826T180000Z
+DTSTART;TZID=Europe/Minsk:20250826T180000
+DTEND;TZID=Europe/Minsk:20250826T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-20@rehab
+DTSTAMP:20250827T180000Z
+DTSTART;TZID=Europe/Minsk:20250827T180000
+DTEND;TZID=Europe/Minsk:20250827T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-21@rehab
+DTSTAMP:20250828T180000Z
+DTSTART;TZID=Europe/Minsk:20250828T180000
+DTEND;TZID=Europe/Minsk:20250828T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-22@rehab
+DTSTAMP:20250829T180000Z
+DTSTART;TZID=Europe/Minsk:20250829T180000
+DTEND;TZID=Europe/Minsk:20250829T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-23@rehab
+DTSTAMP:20250830T180000Z
+DTSTART;TZID=Europe/Minsk:20250830T180000
+DTEND;TZID=Europe/Minsk:20250830T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-24@rehab
+DTSTAMP:20250831T180000Z
+DTSTART;TZID=Europe/Minsk:20250831T180000
+DTEND;TZID=Europe/Minsk:20250831T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-25@rehab
+DTSTAMP:20250901T180000Z
+DTSTART;TZID=Europe/Minsk:20250901T180000
+DTEND;TZID=Europe/Minsk:20250901T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-26@rehab
+DTSTAMP:20250902T180000Z
+DTSTART;TZID=Europe/Minsk:20250902T180000
+DTEND;TZID=Europe/Minsk:20250902T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-27@rehab
+DTSTAMP:20250903T180000Z
+DTSTART;TZID=Europe/Minsk:20250903T180000
+DTEND;TZID=Europe/Minsk:20250903T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-28@rehab
+DTSTAMP:20250904T180000Z
+DTSTART;TZID=Europe/Minsk:20250904T180000
+DTEND;TZID=Europe/Minsk:20250904T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:lfk-29@rehab
+DTSTAMP:20250905T180000Z
+DTSTART;TZID=Europe/Minsk:20250905T180000
+DTEND;TZID=Europe/Minsk:20250905T182000
+SUMMARY:🏋️ ЛФК для поясницы
+DESCRIPTION:15–20 минут: мостик, растяжка, планка, кошка-корова.
+END:VEVENT
+BEGIN:VEVENT
+UID:movalis-0@rehab
+DTSTAMP:20250807T100000Z
+DTSTART;TZID=Europe/Minsk:20250807T100000
+DTEND;TZID=Europe/Minsk:20250807T101000
+SUMMARY:💊 Приём Мовалиса (при боли)
+DESCRIPTION:1 таблетка после еды. Только если болит.
+END:VEVENT
+BEGIN:VEVENT
+UID:movalis-1@rehab
+DTSTAMP:20250808T100000Z
+DTSTART;TZID=Europe/Minsk:20250808T100000
+DTEND;TZID=Europe/Minsk:20250808T101000
+SUMMARY:💊 Приём Мовалиса (при боли)
+DESCRIPTION:1 таблетка после еды. Только если болит.
+END:VEVENT
+BEGIN:VEVENT
+UID:movalis-2@rehab
+DTSTAMP:20250809T100000Z
+DTSTART;TZID=Europe/Minsk:20250809T100000
+DTEND;TZID=Europe/Minsk:20250809T101000
+SUMMARY:💊 Приём Мовалиса (при боли)
+DESCRIPTION:1 таблетка после еды. Только если болит.
+END:VEVENT
+END:VCALENDAR
